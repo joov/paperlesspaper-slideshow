@@ -1,0 +1,33 @@
+# Konfiguration für paperlesspaper_slideshow.py
+#
+# Die Datei nach ~/.config/paperlesspaper-slideshow.conf kopieren und mit
+# "chmod 600" nur für dich lesbar machen, weil der API-Key darin steht.
+# Jeden Wert kann man stattdessen auch auf der Kommandozeile angeben.
+
+[paperlesspaper]
+
+# API-Key aus deinem paperlesspaper-Konto: web.paperlesspaper.de/account
+# Alternativ in der Umgebungsvariable PAPERLESSPAPER_API_KEY setzen.
+api_key = HIER_DEN_API_KEY_EINTRAGEN
+
+# Basis-URL der API. Nur ändern, wenn paperlesspaper eine andere Adresse nennt.
+base_url = https://api.paperlesspaper.de/v1
+
+# ID des Rahmens. Nur nötig, wenn der Account mehrere Rahmen hat.
+# Das Skript nennt die IDs, wenn es eine braucht.
+device_id =
+
+# ID der Organisation. Nur nötig, wenn der Account mehrere hat.
+organization_id =
+
+# Höchstzahl an Bildern in der Bibliothek. Die ältesten Bilder über diesem
+# Limit werden gelöscht.
+max_images = 50
+
+# Name der Diashow in der Bibliothek. Das Skript passt die Diashow mit diesem
+# Namen an oder legt sie an.
+slideshow_name = Diashow
+
+# true: nur Bilder berücksichtigen, die diesem Rahmen zugeordnet sind.
+# Das schützt die Bilder anderer Rahmen im selben Account.
+only_frame_images = false
